@@ -30,6 +30,10 @@ Where engineers experiment, build, and ship open-source tools for the Exasol eco
 <td width="80" align="center"><a href="https://github.com/exasol-labs/exasol-agent-skills"><img src="https://raw.githubusercontent.com/exasol-labs/exasol-agent-skills/main/assets/logo.svg" width="60" alt="Exasol Agent Skills"></a></td>
 <td><a href="https://github.com/exasol-labs/exasol-agent-skills"><b>exasol-agent-skills</b></a><br/>Claude Code plugin that gives your AI agent Exasol expertise — exapump, SQL, and cloud data loading.</td>
 </tr>
+<tr>
+<td width="80" align="center"><a href="https://github.com/exasol-labs/exasol-vscode"><img src="https://img.icons8.com/color/96/visual-studio-code-2019.png" width="60" alt="VS Code"></a></td>
+<td><a href="https://github.com/exasol-labs/exasol-vscode"><b>exasol-vscode</b></a><br/>VS Code extension for Exasol — database connections, IntelliSense for SQL, query execution, and an object explorer.</td>
+</tr>
 </table>
 
 ---
