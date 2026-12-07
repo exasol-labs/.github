@@ -19,11 +19,15 @@ Where engineers experiment, build, and ship open-source tools for the Exasol eco
 
 <table>
 <tr>
-<td width="80" align="center"><a href="https://github.com/exasol-labs/exarrow-rs"><img src="https://raw.githubusercontent.com/exasol-labs/exarrow-rs/main/assets/exarrow-logo.svg" width="60" alt="exarrow-rs"></a></td>
+<td width="80" align="center"><a href="https://github.com/exasol-labs/lakehouse-engine-rs"><img src="https://raw.githubusercontent.com/exasol-labs/lakehouse-engine-rs/main/assets/logo.svg" width="60" alt="lakehouse-engine-rs"></a></td>
+<td><a href="https://github.com/exasol-labs/lakehouse-engine-rs"><b>lakehouse-engine-rs</b></a><br/>In-place query engine for Lakehouses (Iceberg and Delta Lake) for Exasol. Written in Rust.</td>
+</tr>
+<tr>
+<td width="80" align="center"><a href="https://github.com/exasol-labs/exarrow-rs"><img src="https://raw.githubusercontent.com/exasol-labs/exarrow-rs/main/assets/logo.svg" width="60" alt="exarrow-rs"></a></td>
 <td><a href="https://github.com/exasol-labs/exarrow-rs"><b>exarrow-rs</b></a><br/>ADBC-compatible driver for Exasol with Apache Arrow support. Written in Rust.</td>
 </tr>
 <tr>
-<td width="80" align="center"><a href="https://github.com/exasol-labs/exapump"><img src="https://raw.githubusercontent.com/exasol-labs/exapump/main/assets/exapump-logo.svg" width="60" alt="exapump"></a></td>
+<td width="80" align="center"><a href="https://github.com/exasol-labs/exapump"><img src="https://raw.githubusercontent.com/exasol-labs/exapump/main/assets/logo.svg" width="60" alt="exapump"></a></td>
 <td><a href="https://github.com/exasol-labs/exapump"><b>exapump</b></a><br/>Single-binary CLI for Exasol data exchange — import, export, and SQL in one command.</td>
 </tr>
 <tr>
